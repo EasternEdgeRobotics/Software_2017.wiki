@@ -55,8 +55,8 @@ vagrant up topside
 And setting your `http_proxy` and `https_proxy` environment variables to `http://192.168.88.2/`:
 
 ```bash
-export http_proxy=http://192.168.88.2/
-export https_proxy=http://192.168.88.2/
+export http_proxy=http://192.168.88.2:3128/
+export https_proxy=http://192.168.88.2:3128/
 ```
 
 ### IntelliJ IDEA
