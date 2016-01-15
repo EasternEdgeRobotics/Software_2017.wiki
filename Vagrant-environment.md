@@ -59,6 +59,8 @@ export http_proxy=http://192.168.88.2:3128/
 export https_proxy=http://192.168.88.2:3128/
 ```
 
+Note that when running commands as root via `sudo`, you will need to pass the `-E` flag to keep your environment variables.
+
 ### IntelliJ IDEA
 
 There exists a [Vagrant IntelliJ IDEA plugin](https://plugins.jetbrains.com/plugin/7379)
