@@ -9,9 +9,9 @@ If you are unfamiliar with virtualization and what it offers, the following reso
 
 ## `Vagrantfile`
 
-The `Vagrantfile` is the single file that contains all of the details. This file defines each of the available Virtual Machines (VMs), their names, what operating system (or box) it should use, what steps should be performed when starting it (called provisioning, e.g. installing software dependencies), and what resources the host machine should offer to it.
+The `Vagrantfile` is the single file that contains all of the details of the Vagrant setup for the project. This file defines each of the available Virtual Machines (VMs), their names, what operating system (called "box") it should use, what steps should be performed when starting it (called provisioning, e.g. installing software dependencies), and what resources the host machine should offer to it.
 
-The `Vagrantfile` in this project defines four VMs:
+The project includes a [Vagrant multi-machine environment][Vagrant] to model the topology of the ROV. As such, the `Vagrantfile` defines six virtual machines (VMs):
 
 - `rasprime`
 - `topside`
@@ -19,6 +19,57 @@ The `Vagrantfile` in this project defines four VMs:
 - `picamera2`
 - `picamera3`
 - `picamera4`
+
+## Working with Vagrant
+
+Before working with Vagrant, make sure you have the following installed:
+
+- [VirtualBox](https://www.virtualbox.org/manual/ch01.html#intro-installing)
+- [Vagrant](https://docs.vagrantup.com/v2/installation/index.html)
+
+Note that installing Vagrant 1.8.x or newer will install VirtualBox for you if you do not have VirtualBox installed.
+
+You need to have both installed before running any of the commands below will work.
+
+To familiarise yourself with Vagrant, have a read through the [Getting Started](https://docs.vagrantup.com/v2/getting-started/) section from the Vagrant website. Vagrant has a lot of features, but only a subset of them are used in this project. 
+
+You can see the list of VMs defined and their current status by running:
+
+```
+vagrant status
+```
+
+The topside VM is the primary (default) VM, and will be the VM that is controlled when a machine name is not specified. To create and start the topside VM, you can run:
+
+```
+vagrant up
+```
+
+To [SSH](https://en.wikipedia.org/wiki/Secure_Shell#Usage) into the topside VM, you can run:
+
+```
+vagrant ssh
+```
+
+When you want to power off the topside VM, you can run:
+
+```
+vagrant halt
+```
+
+For more about the topside VM and why it is the primary VM, [see the Wiki][Vagrant wiki]. As for the other VMs, you can control them similarly by specifying the name of the machine you want to control in the command. For example:
+
+```
+vagrant up picamera1
+```
+
+```
+vagrant ssh picamera1
+```
+
+```
+vagrant halt picamera1
+```
 
 ## Tips & tricks
 
