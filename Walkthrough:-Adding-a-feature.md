@@ -37,3 +37,11 @@ TBA
 ## Running the application on hardware
 
 TBA
+
+## Submitting a Pull Request
+
+TBA
+
+## Merging your code into `master`
+
+TBA
