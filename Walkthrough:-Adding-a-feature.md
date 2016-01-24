@@ -25,3 +25,15 @@ TBA
 ## Adding a new feature
 
 TBA
+
+## Building the application
+
+TBA
+
+## Testing the application
+
+TBA
+
+## Running the application on hardware
+
+TBA
