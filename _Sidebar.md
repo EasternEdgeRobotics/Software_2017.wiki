@@ -2,25 +2,28 @@
 
 * [[Home]]
 * [[1000ft overview]]
+* [[Design rationale]]
 * [[Configuration]]
     * [[Rapberry Pi images]]
     * [[Ansible playbooks]]
-* [[Design rationale]]
+    * [[Deployment process]]
 
-**Getting started**
+**Getting things done**
 
 * [[Quick start]]
 * [[Vagrant environment]]
 * [[Connecting to the ROV network]]
 * [[Command line interface]]
 * [[Walkthrough: Adding a feature]]
+* [[Deploying the application]]
+* [[Running the application topside]]
 
 **Development**
 
 * [Contributing guidelines](https://github.com/EasternEdgeRobotics/2016/blob/master/CONTRIBUTING.md)
 * [[Libraries and resources]]
 
-**Hardware**
+**Hardware and misc.**
 
 * [[Network Topology]]
 * [[Topological diagram]]
