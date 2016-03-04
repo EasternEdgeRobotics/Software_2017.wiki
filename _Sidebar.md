@@ -15,6 +15,7 @@
 * [[Connecting to the ROV network]]
 * [[Command line interface]]
 * [[Walkthrough: Adding a feature]]
+* [[Testing changes to the application]]
 * [[Deploying the application]]
 * [[Running the application topside]]
 
