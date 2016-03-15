@@ -1,1 +1,1 @@
-[![Topological Diagram](https://cloud.githubusercontent.com/assets/10678515/13498947/b5c812e8-e136-11e5-896e-5f2496e23d0e.png)](https://cloud.githubusercontent.com/assets/10678515/13498947/b5c812e8-e136-11e5-896e-5f2496e23d0e.png)
+[![Topological Diagram](https://cloud.githubusercontent.com/assets/10678515/13764983/2a201866-ea38-11e5-87e9-28c5a91f9da1.png)
