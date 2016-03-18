@@ -3,7 +3,7 @@
 * [[Home]]
 * [[1000ft overview]]
 * [[Design rationale]]
-* [[Configuration]]
+* Configuration
     * [[Rapberry Pi images]]
     * [[Ansible playbooks]]
     * [[Deployment process]]
