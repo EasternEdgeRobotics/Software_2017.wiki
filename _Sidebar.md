@@ -27,5 +27,6 @@
 
 **Hardware and misc.**
 
+* [[Electrical schematics]]
 * [[Network Topology]]
 * [[Topological diagram]]
