@@ -22,7 +22,8 @@
 **Development**
 
 * [Contributing guidelines](https://github.com/EasternEdgeRobotics/2016/blob/master/CONTRIBUTING.md)
-* [[Libraries and resources]]
+* [[Libraries]]
+* [[Resources]]
 
 **Hardware and misc.**
 
