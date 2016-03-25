@@ -12,7 +12,7 @@ Installing software on Debian-based distributions uses `apt` (or `apt-get`). For
 2. Configure the proxy settings (note that this needs to be run once in each new Terminal session)
     1. `export http_proxy=http://192.168.88.3:3128/`
     2. `export https_proxy=http://192.168.88.3:3128/`
-    3. Test the internet connection using `curl www.google.com`, you should see HTML output
+    3. You can test the internet connection by typing `curl www.google.com`. You should see HTML output.
 3. Update the apt sources using `sudo -E apt update`
 4. Install `htop` using `sudo -E apt install htop`
 
@@ -21,6 +21,6 @@ Installing software on Debian-based distributions uses `apt` (or `apt-get`). For
 To install [mpv](https://mpv.io) you will need to add its package to the `apt` sources:
 
 1. Configure proxy settings (see the example above)
-2. `sudo -E add-apt-repository ppa:mc3man/ffmpeg-test1`
+2. `sudo -E add-apt-repository ppa:mc3man/ffmpeg-test1` (press enter to continue when prompted)
 3. `sudo -E apt update`
-4. `sudo -E apt install mpv`
+4. `sudo -E apt install mpv` (type 'Y' to continue when prompted)
