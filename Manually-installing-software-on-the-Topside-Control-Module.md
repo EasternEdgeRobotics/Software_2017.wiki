@@ -22,4 +22,5 @@ To install [mpv](https://mpv.io) you will need to add its package to the `apt` s
 
 1. Configure proxy settings (see the example above)
 2. `sudo -E add-apt-repository ppa:mc3man/ffmpeg-test1`
-3. `sudo -E apt install mpv`
+3. `sudo -E apt update`
+4. `sudo -E apt install mpv`
