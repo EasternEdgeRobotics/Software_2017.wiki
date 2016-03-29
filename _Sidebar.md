@@ -4,6 +4,7 @@
 * [[1000ft overview]]
 * [[Design rationale]]
 * Configuration
+    * [[Initial topside configuration]]
     * [Raspberry Pi images](https://github.com/EasternEdgeRobotics/Raspberries)
     * [[Ansible playbooks]]
     * [[Deployment process]]
