@@ -8,6 +8,7 @@ Connect the signal cables as follows
  - Black – Ground (Arduino ground and power supply ground should be the same point. Add jumpers are required)
  - Yellow (or possible red, depending on the revision) to Arduino pin 2
  - White and Green left floating (not connected to anything. These are the I2C lines)
+
 Power on the thruster. It should draw approximately 0.02 A (20 mA) while idle.
 
 Download the latest BlueESC firmware zip file [here](http://docs.bluerobotics.com/blueesc/firmware/blueesc_firmware_2015-07-09_a34f109.zip). Extract it to wherever you would like.
