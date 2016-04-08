@@ -15,9 +15,9 @@ Download the latest BlueESC firmware zip file [here](http://docs.bluerobotics.co
 
 Using [KKMulticopterTool](http://lazyzero.de/en/modellbau/kkmulticopterflashtool) set the following parameters:
  - Set the programmer to ArduinoUSBLinker
- - Select the port with your Arduino (COM## on windows)-.
-Set the controller to atmega 8-based brushless ESC (8kB flash)
- - Under “Flashing”, click on the “File” tab and browse to the firmware file you wish to flash. Note that blueesc_id0.hex will set the I2C address as 0x29, blueesc_id16.hex is 0x39. You can math to figure out the rest.
+ - Select the port with your Arduino (COM## on windows)
+ - Set the controller to atmega 8-based brushless ESC (8kB flash)
+ - Under “Flashing”, click on the “File” tab and browse to the firmware file you wish to flash. Note that `blueesc_id0.hex` will set the I2C address as 0x29, `blueesc_id16.hex` is 0x39. You can math to figure out the rest.
  - Click the green button in the KKMulticopter window to flash your BlueESC.
 
 That’s it! You should be able to hook up the I2C lines to an I2C bus (and remember to ground the PWM line with the rest of the grounds) and detect the thruster on the address you set!
