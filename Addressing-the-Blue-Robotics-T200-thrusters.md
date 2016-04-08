@@ -1,4 +1,3 @@
-Steps to Flash Blue ESC with new address (or any other firmware update):
 This mostly follows the instructions on the BlueRobotics [BlueESC Documentation](http://docs.bluerobotics.com/bluesc/) but has been fixed for clarity
 
 Using an arduino UNO (Yes, preferably an uno) load the sketch called [ArduinoUSBLinker](https://github.com/bluerobotics/ArduinoUSBLinker) to the Arduino.
