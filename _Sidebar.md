@@ -31,6 +31,7 @@
 * [[Electronics parts list]]
 * Configuration
     * [[Addressing the Blue Robotics T200 thrusters]]
+* [[Troubleshooting|Troubleshooting hardware]]
 * [[Electrical schematics]]
 * [[Network Topology]]
 * [[Topological diagram]]
