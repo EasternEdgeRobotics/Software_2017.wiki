@@ -11,5 +11,5 @@ Running tests\* on the Raspberry Pi is a multi-part process.
 \* Tests in this context referring to any changes that do not belong in the main source tree.
 
 1. Build a test JAR via `gradle testJar`
-2. Copy the JAR from `build/libs/rov-1.0.0-SNAPSHOT-tests.jar` to the Raspberry Pi
-3. Run your test class via `java -cp rov-1.0.0-SNAPSHOT-tests.jar $mainClassName`
+2. Copy the JAR from `build/libs/rov-1.0.0-tests.jar` to the Raspberry Pi
+3. Run your test class via `java -cp rov-1.0.0-tests.jar $mainClassName`
