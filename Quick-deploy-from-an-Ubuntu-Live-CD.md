@@ -5,7 +5,7 @@ Assumptions:
 - You have a Ubuntu Live image (on a flash disk **at least 16GB**...I mean, it should work with something smaller, but I provide no guarantees)
 - The image is for Ubuntu 15.10
 - You have an Internet connection
-- You have a means to connect to the topside switch (Ethernet adapter and wire)
+- You have a means to connect to the topside switch (Ethernet adapter and cable)
 - There is **an existing** release you want to deploy—this page does not detail the process for editing the control software
 
 ## Connecting to the ROV network
