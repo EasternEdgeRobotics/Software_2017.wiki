@@ -15,7 +15,7 @@ Notes:
 - Connect to the ROV network before connecting to the Internet via Wi-Fi
 - Your IP address will need to be `192.168.88.3`
 
-Things start of, unfortunately, a bit hand-wavy. Look at [[Initial topside configuration]], and follow the instructions there for setting a static IP address via the first four (4) non-optional bullet points under "Process". Remember to use `192.168.88.3` in place of `192.168.88.2` (as per the note above).
+Things start off, unfortunately, a bit hand-wavy. Look at [[Initial topside configuration]], and follow the instructions there for setting a static IP address via the first four (4) non-optional bullet points under "Process". Remember to use `192.168.88.3` in place of `192.168.88.2` (as per the note above).
 
 ## Installing updates
 
