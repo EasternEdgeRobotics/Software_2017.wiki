@@ -27,6 +27,8 @@ sudo apt update && sudo apt upgrade
 
 ## Installing Ansible
 
+Run the following in a terminal window:
+
 ```bash
 sudo apt-add-repository -y ppa:ansible/ansible
 sudo apt-get update
@@ -41,7 +43,8 @@ sudo apt-get -y install ansible
 
 ## Setup your development environment
 
-1. Edit the hosts file in the `playbooks` directory to contain the following contents:
+1. Run `gedit playbooks/hosts` to open up the hosts file in a text editor
+2. Edit the hosts file to have the following contents:
 
         [captain]
         192.168.88.3 ansible_connection=local ansible_user=ubuntu
@@ -55,9 +58,9 @@ sudo apt-get -y install ansible
         [picamera]
         192.168.88.5 ansible_user=pi ansible_ssh_pass=raspberry
 
-2. Run `ansible-playbook playbooks/all.yml`
-3. Wait a bit
-4. Additionally run (and wait for) `sudo apt-get install openjfx`
+3. Run `ansible-playbook playbooks/all.yml`
+4. Wait a bit
+5. Additionally run (and wait for) `sudo apt-get install openjfx`
 
 ## Build the control software
 
