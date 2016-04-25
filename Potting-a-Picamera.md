@@ -1,0 +1,1 @@
+This page outlines the process for potting a Raspberry Pi camera.
