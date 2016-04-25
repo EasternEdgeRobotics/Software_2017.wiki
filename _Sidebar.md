@@ -29,6 +29,8 @@
 **Hardware and misc.**
 
 * [[Electronics parts list]]
+* Processes
+    * [[Potting a Picamera]]
 * Configuration
     * [[Addressing the Blue Robotics T200 thrusters]]
 * [[Troubleshooting|Troubleshooting hardware]]
