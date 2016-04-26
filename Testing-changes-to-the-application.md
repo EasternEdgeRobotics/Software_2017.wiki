@@ -13,3 +13,14 @@ Running tests\* on the Raspberry Pi is a multi-part process.
 1. Build a test JAR via `gradle testJar`
 2. Copy the JAR from `build/libs/Rov-1.0.0-tests.jar` to the Raspberry Pi
 3. Run your test class via `java -cp Rov-1.0.0-tests.jar $mainClassName`
+
+As a convenience, you can define the following shell functions:
+
+```bash
+copy () { sshpass -p raspberry scp build/libs/Rov-1.0.0-tests.jar pi@$1:~ ; }
+run () { sshpass -p raspberry ssh pi@192.168.88.13 sudo java -cp Rov-1.0.0-tests.jar $@ ; }
+```
+
+Example usage:
+
+    copy 192.168.88.13 && run com.easternedgerobotics.rov.integration.PololuMaestroQuickTest 1550
