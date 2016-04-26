@@ -18,7 +18,7 @@ As a convenience, you can define the following shell functions:
 
 ```bash
 copy () { sshpass -p raspberry scp build/libs/Rov-1.0.0-tests.jar pi@$1:~ ; }
-run () { sshpass -p raspberry ssh pi@192.168.88.13 sudo java -cp Rov-1.0.0-tests.jar $@ ; }
+run () { local pi=$1; shift; sshpass -p raspberry ssh pi@$pi sudo java -cp Rov-1.0.0-tests.jar $@ ; }
 ```
 
 Example usage:
