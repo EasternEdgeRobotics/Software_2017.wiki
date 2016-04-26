@@ -23,4 +23,4 @@ run () { local pi=$1; shift; sshpass -p raspberry ssh pi@$pi sudo java -cp Rov-1
 
 Example usage:
 
-    copy 192.168.88.13 && run com.easternedgerobotics.rov.integration.PololuMaestroQuickTest 1550
+    copy 192.168.88.13 && run 192.168.88.13 com.easternedgerobotics.rov.integration.PololuMaestroQuickTest 1550
