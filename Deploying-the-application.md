@@ -32,5 +32,6 @@ For example:
 Quick deploy:
 
 1. Connect the ROV network with the ROV powered on
-2. `vagrant up captain`
-3. `vagrant ssh captain --command 'cd workspace && ansible-playbook playbooks/deploy.yml'`
+2. `gradle clean build`
+3. `vagrant up captain`
+4. `vagrant ssh captain --command 'cd workspace && ansible-playbook playbooks/deploy.yml'`
