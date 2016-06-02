@@ -10,7 +10,7 @@ This page details the process for viewing the Picamera video feeds via [mpv](htt
             --fps=48
             --title=ROV -
 
-2. Log into a Picamera (e.g. `sshpass -p raspberry ssh pi@$ip`) and pipe `raspivid` through `nc`:
+2. Log into a Pi (e.g. `sshpass -p raspberry ssh pi@$ip`) and pipe `raspivid` through `nc`:
 
         rapivid -t 0 -w 1296 -h 720 -fps 24 -o - | nc 192.168.88.2 12345
 
