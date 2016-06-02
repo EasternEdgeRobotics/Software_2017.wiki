@@ -18,6 +18,7 @@
 * [[Testing changes to the application]]
 * [[Deploying the application]]
 * [[Running the application topside]]
+* [[Running the Picamera video feed]]
 
 **Development**
 
