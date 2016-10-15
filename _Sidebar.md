@@ -12,6 +12,7 @@
 **Getting things done**
 
 * [[Quick start]]
+* [[Getting Started/Workspace Setup]]
 * [[Vagrant environment]]
 * [[Connecting to the ROV network]]
 * [[Walkthrough: Adding a feature]]
