@@ -1,4 +1,4 @@
-This is a guide for setting up your development environment for the first time. What follows is one way you can get the control software set up on your computer. None of these programs are required, you can use whatever you're comfortable with.
+This is a guide for setting up your development environment for the first time. What follows is one way you can get the control software set up on your computer. Some of these programs are required but for some of them you can just use whatever you're comfortable with.
 
 ### Java
 
