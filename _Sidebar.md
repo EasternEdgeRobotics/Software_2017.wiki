@@ -13,6 +13,7 @@
 
 * [[Quick start]]
 * [[Getting Started/Workspace Setup]]
+* [[Git-Cheatsheet]]
 * [[Vagrant environment]]
 * [[Connecting to the ROV network]]
 * [[Walkthrough: Adding a feature]]
