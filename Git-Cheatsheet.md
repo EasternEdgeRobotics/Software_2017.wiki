@@ -1,10 +1,10 @@
 Here are some common actions performed with git and how to do them.
 
-[I want to start working on a feature](#I-want-to-start-working-on-a-feature)
-[I want to publish my changes](#I-want-to-publish-my-changes)
-[I want to incorporate changes in master in my branch](#I-want-to-incorporate-changes-in-master-in-my-branch)
-[I want to merge my code into master](#I-want-to-merge-my-code-into-master)
-[I want to get a fresh copy of `2016` on my computer](#I-want-to-get-a-fresh-copy-of-2016-on-my-computer)
+* [I want to start working on a feature](#I-want-to-start-working-on-a-feature)
+* [I want to publish my changes](#I-want-to-publish-my-changes)
+* [I want to incorporate changes in master in my branch](#I-want-to-incorporate-changes-in-master-in-my-branch)
+* [I want to merge my code into master](#I-want-to-merge-my-code-into-master)
+* [I want to get a fresh copy of `2016` on my computer](#I-want-to-get-a-fresh-copy-of-2016-on-my-computer)
 
 ### I want to start working on a feature
 
