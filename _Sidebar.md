@@ -36,6 +36,6 @@
 * Configuration
     * [[Addressing the Blue Robotics T200 thrusters]]
 * [[Troubleshooting|Troubleshooting hardware]]
-* [[Electrical schematics]]
+* [[Blue Puttee Electrical Overview]]
 * [[Network Topology]]
 * [[Topological diagram]]
