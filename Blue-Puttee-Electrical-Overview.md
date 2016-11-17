@@ -11,7 +11,7 @@ BP employs three [DVQ0135V2NBSC DC-DC converters](http://power.murata.com/data/p
 ### Info
 * V<sub>in</sub> = 36 - 72V. We use 48V, see system brownouts below 36V.
 * P<sub>out</sub> goes up to 420W. In practice, we only need two DC-DCs to function, third is for redundancy
-* Addressable and can be communicated with over a SMBus protocol. This was never implemented on BP, but is desired. See [Issue 34](../../issues/34).
+* Addressable and can be communicated with over a SMBus protocol. This was never implemented on BP, but is desired. See [Issue 34](../../2017/issues/34).
 * Difficult to properly solder. Pin 2 and 4 must be tied together, as well as pins 16 and 6. A circuit board was created to deal with making these connections. This board must be updated if PMBus addresses are to be implemented.
 
 ## Motor Controllers
@@ -26,7 +26,7 @@ The pins are initially a little confusing on this device. They are as follows:
 * M1A/M1B/M2A/M2B: The differential motor outputs, as controlled by S1 and S2.
 
 ### Settings
-On the 2x5s, you'll see 6 switches. In 2016, we chose to use RC control because it's the same as the input the ESCs take. See [Issue 22](../../issues/22) for a past treatment of this.
+On the 2x5s, you'll see 6 switches. In 2016, we chose to use RC control because it's the same as the input the ESCs take. See [Issue 22](../../2017/issues/22) for a past treatment of this.
 * Switch 1 & 2: Sets the input mode of the motor controllers. We use RC mode, obtained with 1=OFF, 2=ON 
 * Switch 3: Lithium Cutoff Enable: When OFF, the switch will shut the motor controller down if it does not receive the proper voltage when running on Lithium Ion Batteries. Should be ON.
 * Switch 4: Mixed or independent motor control mode. We use independent, achieved with 4=OFF
@@ -41,7 +41,7 @@ In BP, the connections are made as follows:
 * Motor Controller 2 Channel 2 -> Lights (Blue Wires)
 
 ## Electronic Speed Controllers
-Right now, Blue Puttee uses 6 [ESCs](https://hobbyking.com/media/file/314791443X94785X6.pdf) to control each of its Blue Robotics T200 Thrusters. These are brushless DC motors, and need a 3 phase AC signal created by the ESCs. The ESCs each take in a separate PWM signal, implemented in software [here](https://github.com/EasternEdgeRobotics/2017/blob/master/src/main/java/com/easternedgerobotics/rov/io/Thruster.java). There are options to address these ESCs with I2C in the future (or the past 😛) , as discussed in [Issue 9](../../issues/9).
+Right now, Blue Puttee uses 6 [ESCs](https://hobbyking.com/media/file/314791443X94785X6.pdf) to control each of its Blue Robotics T200 Thrusters. These are brushless DC motors, and need a 3 phase AC signal created by the ESCs. The ESCs each take in a separate PWM signal, implemented in software [here](https://github.com/EasternEdgeRobotics/2017/blob/master/src/main/java/com/easternedgerobotics/rov/io/Thruster.java). There are options to address these ESCs with I2C in the future (or the past 😛) , as discussed in [Issue 9](../../2017/issues/9).
 ### Pinout
 ![](https://hobbyking.com/media/catalog/product/cache/1/thumbnail/565x414/9df78eab33525d08d6e5fb8d27136e95/legacy/catalog/39708s2_1__2.jpg)
 
