@@ -26,11 +26,17 @@ The following attempts to list the electronics that will be on the 2017 ROV. Cur
 * 2 [Raspberry Pi Cameras](https://www.adafruit.com/products/3099)
 * 2 [M12 Lens Holders for RasPi Cam](http://www.m12lenses.com/CNC-Machined-Raspberry-Pi-M12-Lens-Holder-Metal-p/pt-lh020rpm.htm)
 * 2 [M12 Lenses, 2.1mm, 145 degree FOV"](http://www.m12lenses.com/2-1mm-F2-2-Board-Lens-p/pt-02120.htm) - Out of stock :(
+* 2 USB to Ethernet Converters from Somewhere
 
 # Internal Monitoring
 
 * 3 [Current Sensors](https://www.pololu.com/product/1186)
 * 1 Digital temperature sensor of some sort
+
+# Buses/ Protection
+
+* 1 Ground Bus with Ring Terminals and everything
+* 1 Fuse Block/Bus for 48V & 12V
 
 # Mission Specific Items
 TBD
