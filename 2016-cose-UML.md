@@ -1,1 +1,0 @@
-![](https://drive.google.com/a/mun.ca/file/d/0Bwyh2QqrBJawOFlObU10ZG9ZWmM/view?usp=sharing)
