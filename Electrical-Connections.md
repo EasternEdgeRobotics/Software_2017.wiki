@@ -2,7 +2,7 @@ WIP Page. Free to suggestions, edits, etc.
 
 Format is:
 * Component Name
-    *Component Pin - Connected 
+    * Component Pin - Connected 
 
 # 12V Section
 
