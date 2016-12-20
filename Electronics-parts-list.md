@@ -17,7 +17,7 @@ The following attempts to list the electronics that will be on the 2017 ROV. Cur
 
 * 1 [MikroTik RouterBoard 260GS](https://routerboard.com/RB260GS)
 * 1 [Raspberry Pi B "RasPrime"](http://canada.newark.com/raspberry-pi/raspberrypi3-modb-1gb/sbc-raspberry-pi-3-mod-b-1gb-ram/dp/77Y6520)
-* 1 [24 Channel Pololu Maestro](https://www.pololu.com/product/1354)
+* 1 [24 Channel Pololu Maestro](https://www.pololu.com/product/1356)
 * 1 SFP Mikrotik S-85DLC05D
 
 # Cameras
