@@ -6,13 +6,13 @@ This page outlines the process for potting a Raspberry Pi camera (see also [#33]
 
     * Remove the stock lens from the PiCam (unscrewing it with a pair of needlenose pliers; it will feel bad), revealing the square image sensor underneath. 
 
-- [ ] Assemble camera pod
-
 ![lens](https://cloud.githubusercontent.com/assets/18233244/21753748/40458cc8-d5c1-11e6-887e-1bf3bf1e7818.png)
 
     * Install the M12 lens mount over top of the image sensor, using two nylon screws, screwed in from the back.
     
     * Screw the Wide Angle Lens into the lens holder
+
+- [ ] Assemble camera pod
 
 - [ ] Slide a piece heatsrink over the USB cable, and then solder wires onto required terminals (using previously potted wire/penetrator if pressure test on can has been completed)
 
