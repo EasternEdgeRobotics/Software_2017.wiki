@@ -9,9 +9,13 @@ Two motor controllers are used. The first is the Sabertooth 2x5 Motor Controller
 The pins on both devices are as follows:
 
 B+/B-: "Battery" input. We put in 12V to B+, GND to B-
+
 GND: Microcontroller Ground. 
+
 5V: A locally created 5V for powering the onboard microcontroller. DO NOT attach it to anything
+
 S1/S2: Control inputs for each motor channel
+
 M1A/M1B/M2A/M2B: The differential motor outputs, as controlled by S1 and S2.
 Settings
 
