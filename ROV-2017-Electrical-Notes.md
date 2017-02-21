@@ -17,7 +17,7 @@ Settings
 
 On the 2x5s, you'll see 6 switches. In 2016, we chose to use RC control because it's the same as the input the ESCs take. 
 
-## Sabertooth 2x5 Motor Controllers
+## Sabertooth 2x5 Motor Controllers Pin Out
 
 Switch 1 & 2: Sets the input mode of the motor controllers. We use RC mode, obtained with 1=OFF, 2=ON
 
@@ -29,7 +29,8 @@ Switch 5: Linear/Exponential Response. We use linear, achieved with 5=ON
 
 Switch 6: R/C Mode/Microcontroller mode select. We had problems last year with microcontroller mode, and use R/C mode.
 
-## Sabertooth 2x5 R/C Controllers
+## Sabertooth 2x5 R/C Controllers Pin Out
+
 On the 2x5 R/Cs, the 6 switches will be as follows:
 
 Switch 1: Mixing mode. With switch 1 in the UP position, the controller is in mixed mode. Switch 1 in the DOWN
