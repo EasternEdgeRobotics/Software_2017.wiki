@@ -2,7 +2,7 @@ This wiki is the main source of documentation for **developers** working with or
 
 ## Roadmap
 
-| Milestone | Target date |
+| Milestone | Deadline |
 |-----------|-------------|
-| Demo | 2016-05-01 |
-| MATE 2016 | 2016-06-23  |
+| Demo | 2017-05-13 |
+| MATE 2016 | 2017-06-23  |
