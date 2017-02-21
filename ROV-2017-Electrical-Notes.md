@@ -3,6 +3,7 @@
 Two motor controllers are used. The first is the Sabertooth 2x5 Motor Controller, which was used on Blue Puttee in 2016, and the Sabertooth 2x5 R/C Motor Controller. They essentially do the same thing, with the difference being that the R/C's have per-soldered connections for Channels and a "flip", and the standard ones don't and the DIP switch ON/OFF are different, as explained below. Either way, both are used in R/C or analog mode.
 
 [Sabertooth 2x5 Motor Controllers](https://www.dimensionengineering.com/products/sabertooth2x5)
+
 [Sabertooth 2x5 R/C Controllers](https://www.dimensionengineering.com/products/sabertooth2x5rc)
 
 The pins on both devices are as follows:
