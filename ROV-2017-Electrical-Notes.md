@@ -17,7 +17,6 @@ GND: Microcontroller Ground.
 S1/S2: Control inputs for each motor channel
 
 M1A/M1B/M2A/M2B: The differential motor outputs, as controlled by S1 and S2.
-Settings
 
 ## Sabertooth 2x5 Motor Controllers DIP Switches
 
