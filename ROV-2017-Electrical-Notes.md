@@ -19,7 +19,7 @@ S1/S2: Control inputs for each motor channel
 M1A/M1B/M2A/M2B: The differential motor outputs, as controlled by S1 and S2.
 Settings
 
-## Sabertooth 2x5 Motor Controllers Pin Out
+## Sabertooth 2x5 Motor Controllers DIP Switches
 
 On the 2x5s, you'll see 6 switches. In 2016, we chose to use RC control because it's the same as the input the ESCs take. 
 
@@ -33,7 +33,7 @@ Switch 5: Linear/Exponential Response. We use linear, achieved with 5=ON
 
 Switch 6: R/C Mode/Microcontroller mode select. We had problems last year with microcontroller mode, and use R/C mode.
 
-## Sabertooth 2x5 R/C Controllers Pin Out
+## Sabertooth 2x5 R/C Controllers DIP Switches
 
 On the 2x5 R/Cs, the 6 switches will be as follows:
 
