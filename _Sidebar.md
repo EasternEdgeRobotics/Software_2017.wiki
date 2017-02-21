@@ -30,6 +30,7 @@
 
 **Hardware and misc.**
 
+* [[ROV 2017 Electrical Notes]]
 * [[Electronics parts list]]
 * Processes
     * [[Potting a Picamera]]
