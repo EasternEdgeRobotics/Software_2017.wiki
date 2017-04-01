@@ -12,7 +12,7 @@ This page details the process for viewing the Picamera video feeds via [mpv](htt
 
 2. Log into a Pi (e.g. `sshpass -p raspberry ssh pi@$ip`) and pipe `raspivid` through `nc`:
 
-        rapivid -t 0 -w 1296 -h 720 -fps 24 -o - | nc 192.168.88.2 12345
+        raspivid -t 0 -w 1296 -h 720 -fps 24 -o - | nc 192.168.88.2 12345
 
 3. ???
 4. Profit
