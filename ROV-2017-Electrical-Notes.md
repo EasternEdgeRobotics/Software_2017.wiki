@@ -48,6 +48,6 @@ Switch 4: Flip Control: Switch 4 in the UP position flips the signal if you want
 Switch 5: Auto calibrate:  In auto-calibrate mode the neutral position is read at power-up and the endpoints are automatically detected. Switch 5 in the DOWN position always uses 1000us for full reverse, 1500us for stop and 2000us for full forward. I don't think we need autocalibration, so switch DOWN.
 
 Switch 6: Timeout:  Switch 6 in the UP position enables timeout. If no signal is received for 1 second, the controller
-turns the motors off. If Switch 6 is in the DOWN position, timeout is disabled and the controller will run at the last commanded speed until a new command is given. We don't want our motors to time out in case the ROV loses control, so turn UP.
+turns the motors off. If Switch 6 is in the DOWN position, timeout is disabled and the controller will run at the last commanded speed until a new command is given. We want the motors to time out if we lose control of the maestro so set this dip switch to UP.
 
 NOTE: The RC Channels have the five volt signal inside the channel wire string (middle orange wire). This CANNOT BE CONNECTED TO THE MAESTRO. If it's connected, the motor controllers will not work. 
