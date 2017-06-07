@@ -1,7 +1,7 @@
-Blue Puttee's electronic system was designed to complete the 2016 MATE contract. Although it was very well designed and implemented. There are modifications that need to be made during the 2017 design cycle. In this guide, we walk through Blue Puttee, and talk about changes that need to be made.
+Vimy's electronic system was designed to complete the 2016 MATE contract. Although it was very well designed and implemented. There are modifications that need to be made during the 2017 design cycle. In this guide, we walk through Vimy, and talk about changes that need to be made.
 # System Integration Diagram
 The following SID displays an overview of the entire electronic system of BP. Take time to familiarize yourself with this diagram, as it is an excellent reference for future system design.
-![](https://cloud.githubusercontent.com/assets/10678515/15696086/e368d902-2787-11e6-82ce-6bca8076fc9f.png)
+![image](https://user-images.githubusercontent.com/7611406/26859893-4fd7c268-4b15-11e7-95c4-fee4f231880d.png)
 # Each Component
 For now, until things become better organised, each component will be a subheading on this page. It's gonna get messy, but that's life.
 ## 48/12 DC-DC Converter
@@ -41,7 +41,7 @@ In BP, the connections are made as follows:
 * Motor Controller 2 Channel 2 -> Lights (Blue Wires)
 
 ## Electronic Speed Controllers
-Right now, Blue Puttee uses 6 [ESCs](https://hobbyking.com/media/file/314791443X94785X6.pdf) to control each of its Blue Robotics T200 Thrusters. These are brushless DC motors, and need a 3 phase AC signal created by the ESCs. The ESCs each take in a separate PWM signal, implemented in software [here](https://github.com/EasternEdgeRobotics/2017/blob/master/src/main/java/com/easternedgerobotics/rov/io/Thruster.java). There are options to address these ESCs with I2C in the future (or the past 😛) , as discussed in [Issue 9](../../2017/issues/9).
+Right now, Vimy uses 6 [ESCs](https://hobbyking.com/media/file/314791443X94785X6.pdf) to control each of its Blue Robotics T200 Thrusters. These are brushless DC motors, and need a 3 phase AC signal created by the ESCs. The ESCs each take in a separate PWM signal, implemented in software [here](https://github.com/EasternEdgeRobotics/2017/blob/master/src/main/java/com/easternedgerobotics/rov/io/Thruster.java). There are options to address these ESCs with I2C in the future (or the past 😛) , as discussed in [Issue 9](../../2017/issues/9).
 ### Pinout
 ![](https://hobbyking.com/media/catalog/product/cache/1/thumbnail/565x414/9df78eab33525d08d6e5fb8d27136e95/legacy/catalog/39708s2_1__2.jpg)
 
