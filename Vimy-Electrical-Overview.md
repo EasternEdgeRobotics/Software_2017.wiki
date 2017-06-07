@@ -2,6 +2,8 @@ Vimy's electronic system was designed to complete the 2016 MATE contract. Althou
 # System Integration Diagram
 The following SID displays an overview of the entire electronic system of BP. Take time to familiarize yourself with this diagram, as it is an excellent reference for future system design.
 ![image](https://user-images.githubusercontent.com/7611406/26859893-4fd7c268-4b15-11e7-95c4-fee4f231880d.png)
+# ROV Communication Diagram
+![image](https://user-images.githubusercontent.com/7611406/26859982-e4c5f28c-4b15-11e7-8a4b-9a5458781fdf.png)
 # Each Component
 For now, until things become better organised, each component will be a subheading on this page. It's gonna get messy, but that's life.
 ## 48/12 DC-DC Converter
