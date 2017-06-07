@@ -37,7 +37,7 @@
 * Configuration
     * [[Addressing the Blue Robotics T200 thrusters]]
 * [[Troubleshooting|Troubleshooting hardware]]
-* [[Blue Puttee Electrical Overview]]
+* [[Vimy Electrical Overview]]
 * [[Network Topology]]
 * [[Topological diagram]]
 * [[Tether Breakdown]]
